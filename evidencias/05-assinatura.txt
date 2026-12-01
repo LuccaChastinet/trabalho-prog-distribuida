@@ -1,0 +1,8 @@
+Mensagem:           Declaro ser autor do documento 0 | CID bafkreidlhh5uuiwpdjfxqxpzc2ktrwm2ee2gzp7j564hqe2owpldnqt33i | SHA-256 6b39fb4a22cf1a4b785df9169538d99a21346cbfe9efb878134eb3d636c27bda
+Assinante:          0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Assinatura:         0x6c60b4585241d58866a737d8d8a3dc3de7bd6c17cdb4a28eb526e5be7edd02ed2f9848ad95e4d774f8c56ae7e1f79eff237fe08881b8270d904b3741a53510051b
+Endereço recuperado: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Autor on-chain:     0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Autoria comprovada: SIM
+Mensagem adulterada -> recupera 0x7ab64E9a3eD7e0EFe6E42BD678C83Ba53CaD3D73 (rejeitada)
+Assinada por outra conta -> recupera 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 (rejeitada)

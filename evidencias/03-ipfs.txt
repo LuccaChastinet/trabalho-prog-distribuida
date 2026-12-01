@@ -1,0 +1,6 @@
+Arquivo enviado:  docs/contrato-exemplo.txt (660 bytes)
+CID gerado:       bafkreidlhh5uuiwpdjfxqxpzc2ktrwm2ee2gzp7j564hqe2owpldnqt33i
+Arquivo baixado:  evidencias/baixado-contrato-exemplo.txt (660 bytes)
+SHA-256 original: 6b39fb4a22cf1a4b785df9169538d99a21346cbfe9efb878134eb3d636c27bda
+SHA-256 baixado:  6b39fb4a22cf1a4b785df9169538d99a21346cbfe9efb878134eb3d636c27bda
+Integridade:      OK - conteúdo idêntico

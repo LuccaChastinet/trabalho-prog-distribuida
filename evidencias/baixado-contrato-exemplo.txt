@@ -1,0 +1,20 @@
+CONTRATO DE PRESTAÇÃO DE SERVIÇOS (EXEMPLO ACADÊMICO)
+
+CONTRATANTE: Empresa Alfa Ltda.
+CONTRATADO: Desenvolvedor Beta
+
+CLÁUSULA 1 - OBJETO
+O CONTRATADO desenvolverá um sistema web conforme especificação anexa.
+
+CLÁUSULA 2 - PRAZO
+O serviço será entregue em 60 (sessenta) dias a contar da assinatura.
+
+CLÁUSULA 3 - VALOR
+O valor total é de R$ 10.000,00, pago em duas parcelas iguais.
+
+CLÁUSULA 4 - REGISTRO
+Este documento é armazenado no IPFS e seu CID e hash SHA-256 são registrados
+no contrato inteligente RegistroDocumentos, servindo como prova de existência,
+integridade e autoria.
+
+Documento fictício, criado apenas para fins didáticos.

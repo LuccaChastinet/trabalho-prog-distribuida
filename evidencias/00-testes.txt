@@ -1,0 +1,9 @@
+
+
+  RegistroDocumentos
+    ✔ registra CID, hash e autor e emite evento (448ms)
+    ✔ rejeita CID vazio e hash duplicado
+
+
+  2 passing (471ms)
+

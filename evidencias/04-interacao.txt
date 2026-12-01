@@ -1,0 +1,10 @@
+Contrato:      0x5FbDB2315678afecb367f032d93F642f64180aa3
+Tx registrar:  0x6528f112bcba65f019f0e601d4e0eab01df03dac34846e131effdbf5272dd1c3
+Bloco:         2 | status: sucesso | gás: 205822
+Evento:        DocumentoRegistrado(id = 0)
+Leitura on-chain do documento 0
+  cid:         bafkreidlhh5uuiwpdjfxqxpzc2ktrwm2ee2gzp7j564hqe2owpldnqt33i
+  hashArquivo: 0x6b39fb4a22cf1a4b785df9169538d99a21346cbfe9efb878134eb3d636c27bda
+  autor:       0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+  timestamp:   2026-12-01T22:54:09.000Z
+Total de documentos: 1

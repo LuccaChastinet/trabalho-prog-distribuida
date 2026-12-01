@@ -1,0 +1,19 @@
+{
+  "name": "cartorio-digital-blockchain",
+  "version": "1.0.0",
+  "description": "Contrato inteligente + IPFS + assinatura digital para registro de documentos",
+  "private": true,
+  "scripts": {
+    "node": "hardhat node",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "ipfs": "node scripts/ipfs.js",
+    "interagir": "hardhat run scripts/interagir.js --network localhost",
+    "assinar": "hardhat run scripts/assinar.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "~2.28.6"
+  }
+}
